@@ -1,5 +1,7 @@
 # Autopilot Branding
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 This repository contains a sample PowerShell script that can be packaged into an Intune Win32 app to customize Windows 10 devices via Windows Autopilot
 (although there's no reason it can't be used with other deployment processes, e.g. MDT or ConfigMgr).
 
